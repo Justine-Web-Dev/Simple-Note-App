@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import dotenc from 'dotenv'
+import dotenv from 'dotenv'
 
 export const connectDB = async ()=>{
   try {
